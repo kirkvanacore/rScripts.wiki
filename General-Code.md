@@ -29,15 +29,17 @@ Stops outputs from using scientific notation
 `options(scipen=999)`
 
 ### Saving R Sessions
-`#save particular objects to an .Rdata file that can be loaded quickly/easily next time`
-`save(x, y, df, file="mydata.RData")`
+```
+#save particular objects to an .Rdata file that can be loaded quickly/easily next time
+save(x, y, df, file="mydata.RData")
 
-`#Load the above file`
-`load ("mydata.RData")`
+#Load the above file
+load ("mydata.RData")
 
-`#Save your entire session`
-`save.image()`
-`Clear Working Environment (w/exceptions)`
+#Save your entire session
+save.image()
+Clear Working Environment (w/exceptions)
+```
 
 ### Scripts to clear your variables/data frames from your environment 
 ```#clear a particular object
@@ -50,7 +52,6 @@ rm(list=ls())
 rm(list=setdiff(ls(), "X")) # X will remain
 ```
 
-
 ### Read In/Out Data
 ```
 #read in from a basic CSV file with row of headers
@@ -59,7 +60,9 @@ df <- read.csv(file="FILE NAME.csv", header=TRUE)
 #read out a dataframe to a CSV
 write.csv(df, "FILE NAME.csv")
 
-#read in from an SPSS data file, requires the read.spss function from the "foreign" package; more options listed here: https://www.rdocumentation.org/packages/foreign/versions/0.8-75/topics/read.spss
+#read in from an SPSS data file
+> #requires the read.spss function from the "foreign" package; 
+> #more options listed here: https://www.rdocumentation.org/packages/foreign/versions/0.8-75/topics/read.spss
 
 data <- read.spss("Revere PowerUp ESSA Strong Data File.sav", 
                   use.value.labels = TRUE, 
@@ -68,6 +71,4 @@ data <- read.spss("Revere PowerUp ESSA Strong Data File.sav",
 
 #Other options: header (default=TRUE), stringsAsFactors (default=TRUE), row.names (default=TRUE)
 ```
-
-
  
