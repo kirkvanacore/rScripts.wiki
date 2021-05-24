@@ -7,7 +7,7 @@ setwd("File Path")
 getwd()
 </code></pre>
 
-#### Installing & Loading Packages
+# Installing & Loading Packages
 This script looks to see if you have installed the packaged in the list, Installs them if you don't and then loads all the packages. 
 <pre><code>
 ####Installing & Loading Packages###
@@ -29,7 +29,7 @@ Stops outputs from using scientific notation
 `options(scipen=999)`
 
 ### Saving R Sessions
-``#save particular objects to an .Rdata file that can be loaded quickly/easily next time`
+`#save particular objects to an .Rdata file that can be loaded quickly/easily next time`
 `save(x, y, df, file="mydata.RData")`
 
 `#Load the above file`
@@ -37,23 +37,23 @@ Stops outputs from using scientific notation
 
 `#Save your entire session`
 `save.image()`
-`Clear Working Environment (w/exceptions)``
+`Clear Working Environment (w/exceptions)`
 
 ### Scripts to clear your variables/data frames from your environment 
-`#clear a particular object
-rm(df)
+`#clear a particular object`
+`rm(df)`
 
-#clear all 
-rm(list=ls())
+`#clear all `
+`rm(list=ls())`
 
-#clear all with exceptions
-rm(list=setdiff(ls(), "X")) # X will remain`
+`#clear all with exceptions`
+`rm(list=setdiff(ls(), "X")) # X will remain`
 
 
 ### Read In/Out Data
-`#read in from a basic CSV file with row of headers
+<pre><code>
+#read in from a basic CSV file with row of headers
 df <- read.csv(file="FILE NAME.csv", header=TRUE)
-
 
 #read out a dataframe to a CSV
 write.csv(df, "FILE NAME.csv")
@@ -63,8 +63,9 @@ write.csv(df, "FILE NAME.csv")
 data <- read.spss("Revere PowerUp ESSA Strong Data File.sav", 
                   use.value.labels = TRUE, 
                   to.data.frame = TRUE,
-                  use.missings = TRUE)
+                 `use.missings = TRUE)
 
-#Other options: header (default=TRUE), stringsAsFactors (default=TRUE), row.names (default=TRUE)`
+#Other options: header (default=TRUE), stringsAsFactors (default=TRUE), row.names (default=TRUE)</code></pre>
+
 
  
