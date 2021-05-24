@@ -40,18 +40,19 @@ Stops outputs from using scientific notation
 `Clear Working Environment (w/exceptions)`
 
 ### Scripts to clear your variables/data frames from your environment 
-`#clear a particular object`
-`rm(df)`
+```#clear a particular object
+rm(df)
 
-`#clear all `
-`rm(list=ls())`
+#clear all 
+rm(list=ls())
 
-`#clear all with exceptions`
-`rm(list=setdiff(ls(), "X")) # X will remain`
+#clear all with exceptions
+rm(list=setdiff(ls(), "X")) # X will remain
+```
 
 
 ### Read In/Out Data
-<pre><code>
+```
 #read in from a basic CSV file with row of headers
 df <- read.csv(file="FILE NAME.csv", header=TRUE)
 
@@ -65,7 +66,8 @@ data <- read.spss("Revere PowerUp ESSA Strong Data File.sav",
                   to.data.frame = TRUE,
                  `use.missings = TRUE)
 
-#Other options: header (default=TRUE), stringsAsFactors (default=TRUE), row.names (default=TRUE)</code></pre>
+#Other options: header (default=TRUE), stringsAsFactors (default=TRUE), row.names (default=TRUE)
+```
 
 
  
