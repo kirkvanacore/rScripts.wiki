@@ -1,4 +1,4 @@
-Checking & Setting Working Directory
+# Checking & Setting Working Directory
 
 <pre><code>
 # Set working directory (all slashes must be forward / not back \)
@@ -8,7 +8,7 @@ setwd("File Path")
 getwd()
 </code></pre>
 
-Installing & Loading Packages
+# Installing & Loading Packages
 
 This script looks to see if you have installed the packaged in the list, Installs them if you don't and then loads all the packages. 
 <pre><code>
