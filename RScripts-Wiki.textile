@@ -12,8 +12,8 @@ getwd()
 Installing & Loading Packages
 
 This script looks to see if you have installed the packaged in the list, Installs them if you don't and then loads all the packages. 
-
-####Installing & Loading Packages###
+<pre><code>
+</code></pre>####Installing & Loading Packages###
 #create list of packages
 packages = c("RPostgreSQL","RPostgres","psych", "lme4", "nlme", "ggplot2", "RColorBrewer", "tidyverse", "plyr", "ggExtra", "hexbin")
 #load install
@@ -27,7 +27,7 @@ library(x, character.only = TRUE)
 rm(packages, package.check)
 No Scientific Notation
 
-Stops outputs from using scientfic notation
+Stops outputs from using scientific notation
 
 options(scipen=999)
 Saving R Sessions
