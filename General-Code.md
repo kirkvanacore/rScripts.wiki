@@ -1,4 +1,4 @@
-# Checking & Setting Working Directory
+### Checking & Setting Working Directory
 
 <pre><code>
 # Set working directory (all slashes must be forward / not back \)
@@ -8,7 +8,7 @@ setwd("File Path")
 getwd()
 </code></pre>
 
-# Installing & Loading Packages
+#### Installing & Loading Packages
 
 This script looks to see if you have installed the packaged in the list, Installs them if you don't and then loads all the packages. 
 <pre><code>
@@ -25,15 +25,14 @@ library(x, character.only = TRUE)
 #clear objects
 rm(packages, package.check)</code></pre>
 
-
-
-No Scientific Notation
+### No Scientific Notation
 
 Stops outputs from using scientific notation
 
-options(scipen=999)
-Saving R Sessions
-#save particular objects to an .Rdata file that can be loaded quickly/easily next time
+`options(scipen=999)`
+
+###Saving R Sessions
+'#save particular objects to an .Rdata file that can be loaded quickly/easily next time
 save(x, y, df, file="mydata.RData")
 
 #Load the above file
@@ -41,7 +40,7 @@ load ("mydata.RData")
 
 #Save your entire session
 save.image()
-Clear Working Environment (w/exceptions)
+Clear Working Environment (w/exceptions)`
 
 Scripts to clear your variables/data frames from your environment 
 
