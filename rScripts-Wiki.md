@@ -1,2 +1,2 @@
 Contents
-* General Code
+* [General Code](https://github.com/kirkvanacore/rScripts/wiki/General-Code)
