@@ -19,7 +19,10 @@ if (!require(x, character.only = TRUE)) {
 install.packages(x, dependencies = TRUE)
 library(x, character.only = TRUE)
 }
-})
+}) 
+</code></pre>
+
+
 #clear objects
 rm(packages, package.check)</code></pre>
 
